@@ -30,7 +30,7 @@ const translations = {
         "experiences.vm.title": "Macchine Virtuali",
         "experiences.vm.desc": "Uso quotidianamente VM per testare nuovi software e sistemi operativi.",
 
-        "footer.text": "© 2026 <a href=\"/\">justmarcolin.dev</a> | Tutti i diritti riservati"
+        "footer.text": "© 2027 <a href=\"/\">justmarcolin.dev</a> | Tutti i diritti riservati"
     },
     en: {
         "nav.about": "ABOUT ME",
@@ -62,7 +62,7 @@ const translations = {
         "experiences.vm.title": "Virtual Machines",
         "experiences.vm.desc": "I use VMs daily to test new software and operating systems.",
 
-        "footer.text": "© 2026 <a href=\"/\">justmarcolin.dev</a> | All Rights Reserved"
+        "footer.text": "© 2027 <a href=\"/\">justmarcolin.dev</a> | All Rights Reserved"
     }
 };
 
